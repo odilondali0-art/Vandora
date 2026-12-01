@@ -1,0 +1,535 @@
+<!DOCTYPE html>
+
+<html lang="fr"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_tab" name="shell-type"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: 'class', theme: { extend: { colors: { 'tertiary': '#006646', 'secondary': '#904d00', 'on-primary-fixed-variant': '#93000b', 'on-tertiary-fixed': '#002114', 'tertiary-fixed-dim': '#68dba9', 'surface-container-low': '#f2f3ff', 'on-secondary-container': '#663500', 'error': '#ba1a1a', 'outline-variant': '#e6bdb8', 'tertiary-fixed': '#85f8c4', 'surface-container-high': '#e2e7ff', 'on-surface-variant': '#5c403c', 'on-error': '#ffffff', 'background': '#faf8ff', 'on-primary-container': '#fff6f5', 'on-surface': '#131b2e', 'error-container': '#ffdad6', 'outline': '#916f6b', 'surface-container': '#eaedff', 'primary-fixed': '#ffdad6', 'on-tertiary-container': '#e1ffec', 'on-tertiary': '#ffffff', 'inverse-surface': '#283044', 'surface-variant': '#dae2fd', 'surface-container-highest': '#dae2fd', 'on-primary-fixed': '#410002', 'surface-tint': '#bf0715', 'primary': '#b70011', 'inverse-on-surface': '#eef0ff', 'secondary-container': '#fe932c', 'surface-container-lowest': '#ffffff', 'on-secondary-fixed-variant': '#6e3900', 'on-secondary-fixed': '#2f1500', 'primary-container': '#dc2626', 'tertiary-container': '#00825a', 'inverse-primary': '#ffb4ab', 'on-error-container': '#93000a', 'secondary-fixed-dim': '#ffb77d', 'on-primary': '#ffffff', 'surface-dim': '#d2d9f4', 'on-secondary': '#ffffff', 'surface': '#faf8ff', 'on-background': '#131b2e', 'on-tertiary-fixed-variant': '#005137', 'secondary-fixed': '#ffdcc3', 'primary-fixed-dim': '#ffb4ab', 'surface-bright': '#faf8ff' }, borderRadius: { 'DEFAULT': '0.25rem', 'lg': '0.5rem', 'xl': '0.75rem', 'full': '9999px' }, spacing: { 'margin': '1.5rem', 'gutter': '1rem', 'space-lg': '1rem', 'space-xs': '0.25rem', 'space-xl': '1.5rem', 'space-sm': '0.5rem', 'gutter-mobile': '0.75rem', 'margin-mobile': '1rem', 'space-md': '0.75rem' }, fontFamily: { 'headline-xl-mobile': ['Plus Jakarta Sans'], 'headline-xl': ['Plus Jakarta Sans'], 'price-hero': ['Plus Jakarta Sans'], 'price-strikethrough': ['Plus Jakarta Sans'], 'headline-lg-mobile': ['Plus Jakarta Sans'], 'body-sm': ['Plus Jakarta Sans'], 'caption': ['Plus Jakarta Sans'], 'body-md': ['Plus Jakarta Sans'], 'headline-md': ['Plus Jakarta Sans'], 'label-sm': ['Plus Jakarta Sans'], 'headline-lg': ['Plus Jakarta Sans'], 'price-card': ['Plus Jakarta Sans'], 'label-md': ['Plus Jakarta Sans'], 'body-lg': ['Plus Jakarta Sans'] }, fontSize: { 'headline-xl-mobile': ['26px', { lineHeight: '32px', letterSpacing: '-0.02em', fontWeight: '800' }], 'headline-xl': ['32px', { lineHeight: '40px', letterSpacing: '-0.02em', fontWeight: '800' }], 'price-hero': ['22px', { lineHeight: '28px', letterSpacing: '-0.02em', fontWeight: '800' }], 'price-strikethrough': ['12px', { lineHeight: '16px', fontWeight: '500' }], 'headline-lg-mobile': ['20px', { lineHeight: '26px', letterSpacing: '-0.01em', fontWeight: '700' }], 'body-sm': ['12px', { lineHeight: '16px', fontWeight: '400' }], 'caption': ['10px', { lineHeight: '12px', letterSpacing: '0.04em', fontWeight: '600' }], 'body-md': ['14px', { lineHeight: '20px', fontWeight: '400' }], 'headline-md': ['18px', { lineHeight: '24px', fontWeight: '700' }], 'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.02em', fontWeight: '700' }], 'headline-lg': ['24px', { lineHeight: '32px', letterSpacing: '-0.01em', fontWeight: '700' }], 'price-card': ['16px', { lineHeight: '20px', fontWeight: '800' }], 'label-md': ['13px', { lineHeight: '16px', fontWeight: '600' }], 'body-lg': ['16px', { lineHeight: '24px', fontWeight: '400' }] } } } };</script><style>@layer base { html, body { width: 100%; margin: 0; padding: 0; } body { overscroll-behavior-y: none; -webkit-tap-highlight-color: transparent; } .pb-safe { padding-bottom: env(safe-area-inset-bottom, 0px); } .pt-safe { padding-top: env(safe-area-inset-top, 0px); } main > :first-child { margin-top: 0 !important; } main > :last-child { margin-bottom: 0 !important; } } ::-webkit-scrollbar { display: none; } .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24; }</style><style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head><body class="bg-surface font-body-md text-on-surface antialiased flex flex-col min-h-screen"><header class="fixed top-0 w-full z-50 bg-surface-container-lowest/90 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)] pt-safe"><div class="h-16 px-margin-mobile flex items-center justify-between gap-space-sm"><div class="flex items-center gap-space-xs"><button aria-label="Menu principal" class="relative w-11 h-11 flex items-center justify-center rounded-lg text-on-surface hover:bg-surface-container transition-colors" type="button"><span class="material-symbols-outlined text-[24px]">menu</span><span class="absolute top-2.5 right-2.5 w-2 h-2 rounded-full bg-primary-container ring-2 ring-surface-container-lowest"></span></button><span class="hidden sm:inline font-headline-md text-headline-md text-on-surface tracking-tight truncate">Accueil</span></div><div class="flex items-center justify-center"><a class="flex items-center gap-space-xs" data-path="accueil" href="#"><img alt="Vandora Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrANpIu0LF2231rertaSXR2F6Rs1qsuMahiRSSGYb1MAgoulHR3dR2xCeKKzh0MgQ-WGSYDCK_5ejFvMrORpRYKqXEuRkT6130-7p1qRpMZA3eTLpT8ybRGxCIXM58ySCPwutFERlQr5O32T0P_TZQH_eU3jeQE5e3wo0-aaukB1iyirZS9whZoI0q8tlZABanddUcRF94_-AkJMGLFCnBKfypBydE85I_ZexELgQ9PJ"/><span class="font-headline-lg-mobile text-headline-lg-mobile font-extrabold text-primary tracking-tight hidden xs:inline">Vandora</span></a></div><div class="flex items-center gap-space-xs"><button aria-label="Profil utilisateur" class="w-11 h-11 flex items-center justify-center rounded-full hover:opacity-90 transition-opacity" type="button"><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></button></div></div></header><main class="flex-1 flex flex-col relative w-full pt-16 pb-20 bg-surface"><div class="flex flex-col w-full">
+<!-- 1. BARRE DE COMMUNE & RECHERCHE UNIFIÉE (Sticky top floating) -->
+<div class="sticky top-0 z-40 bg-surface-container-lowest/95 backdrop-blur-md px-margin-mobile py-space-sm shadow-sm flex flex-col gap-space-xs">
+<!-- Localisation Commune Selector -->
+<div class="flex items-center justify-between">
+<button class="flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-surface-container-low hover:bg-surface-container active:scale-95 transition-all text-left" id="communeBtn" type="button">
+<span class="material-symbols-outlined text-[18px] text-primary" style="font-variation-settings: 'FILL' 1;">location_on</span>
+<span class="font-label-md text-label-md text-on-surface truncate">Livrer à : <strong class="font-bold text-primary" id="selectedCommuneText">Cocody, Abidjan</strong></span>
+<span class="material-symbols-outlined text-[16px] text-on-surface-variant">expand_more</span>
+</button>
+<div class="flex items-center gap-1 text-tertiary font-label-sm text-label-sm bg-tertiary-fixed/30 px-2.5 py-1 rounded-full">
+<span class="w-1.5 h-1.5 rounded-full bg-tertiary animate-pulse"></span>
+<span>Livreurs actifs</span>
+</div>
+</div>
+<!-- Champ de Recherche & Scan -->
+<div class="relative flex items-center">
+<div class="absolute left-3.5 flex items-center pointer-events-none text-on-surface-variant">
+<span class="material-symbols-outlined text-[20px]">search</span>
+</div>
+<input class="w-full h-11 pl-10 pr-20 bg-surface-container-low focus:bg-surface-container-lowest text-on-surface font-body-md text-body-md rounded-lg outline-none transition-all placeholder:text-on-surface-variant/70 shadow-inner" placeholder="Rechercher produit, boutique, immo..." type="search"/>
+<div class="absolute right-2 flex items-center gap-1">
+<button aria-label="Scanner code barre ou produit" class="w-8 h-8 rounded-lg flex items-center justify-center text-on-surface-variant hover:text-primary active:scale-90 transition-transform" type="button">
+<span class="material-symbols-outlined text-[20px]">qr_code_scanner</span>
+</button>
+<button aria-label="Filtres avancés" class="w-8 h-8 rounded-lg flex items-center justify-center bg-primary-container text-on-primary active:scale-90 transition-transform shadow-sm" type="button">
+<span class="material-symbols-outlined text-[18px]">tune</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Modal / Bottom Sheet Sélecteur de Commune (Abidjan) -->
+<div class="fixed inset-0 z-50 bg-inverse-surface/40 backdrop-blur-sm hidden flex-col justify-end transition-opacity duration-300" id="communeSheet">
+<div class="bg-surface-container-lowest rounded-t-xl p-margin-mobile flex flex-col gap-space-md shadow-2xl max-h-[707px] overflow-y-auto">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[22px]">map</span>
+<span class="font-headline-md text-headline-md text-on-surface">Choisir votre commune</span>
+</div>
+<button class="w-8 h-8 rounded-full bg-surface-container flex items-center justify-center text-on-surface-variant" id="closeCommuneBtn" type="button">
+<span class="material-symbols-outlined text-[20px]">close</span>
+</button>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Sélectionnez votre zone pour afficher les boutiques partenaires et les délais express en 45 min.</p>
+<div class="grid grid-cols-2 gap-2" id="communeList">
+<button class="commune-opt p-3 rounded-lg bg-primary/10 text-primary font-label-md text-label-md flex items-center justify-between text-left" data-commune="Cocody" type="button">
+<span>Cocody</span>
+<span class="material-symbols-outlined text-[18px]">check_circle</span>
+</button>
+<button class="commune-opt p-3 rounded-lg bg-surface-container-low text-on-surface font-label-md text-label-md flex items-center justify-between text-left" data-commune="Yopougon" type="button">
+<span>Yopougon</span>
+<span class="font-caption text-caption text-secondary">Express 2h</span>
+</button>
+<button class="commune-opt p-3 rounded-lg bg-surface-container-low text-on-surface font-label-md text-label-md flex items-center justify-between text-left" data-commune="Marcory" type="button">
+<span>Marcory (Zone 4)</span>
+<span class="font-caption text-caption text-tertiary">35 min</span>
+</button>
+<button class="commune-opt p-3 rounded-lg bg-surface-container-low text-on-surface font-label-md text-label-md flex items-center justify-between text-left" data-commune="Plateau" type="button">
+<span>Plateau</span>
+<span class="font-caption text-caption text-tertiary">40 min</span>
+</button>
+<button class="commune-opt p-3 rounded-lg bg-surface-container-low text-on-surface font-label-md text-label-md flex items-center justify-between text-left" data-commune="Treichville" type="button">
+<span>Treichville</span>
+</button>
+<button class="commune-opt p-3 rounded-lg bg-surface-container-low text-on-surface font-label-md text-label-md flex items-center justify-between text-left" data-commune="Koumassi" type="button">
+<span>Koumassi</span>
+</button>
+<button class="commune-opt p-3 rounded-lg bg-surface-container-low text-on-surface font-label-md text-label-md flex items-center justify-between text-left" data-commune="Adjamé" type="button">
+<span>Adjamé</span>
+</button>
+<button class="commune-opt p-3 rounded-lg bg-surface-container-low text-on-surface font-label-md text-label-md flex items-center justify-between text-left" data-commune="Bingerville" type="button">
+<span>Bingerville</span>
+</button>
+</div>
+</div>
+</div>
+<div class="px-margin-mobile flex flex-col gap-space-xl mt-space-sm pb-space-xl">
+<!-- 2. BANNIÈRE PROMOTIONNELLE HERO MOBILE -->
+<div class="relative w-full rounded-xl overflow-hidden shadow-md bg-surface-container-highest">
+<div class="relative w-full aspect-[16/9] min-h-[190px] flex flex-col justify-end p-space-md" data-alt="Vibrant modern African e-commerce campaign visual featuring an elegant Ivorian customer smiling holding luxury shopping bags and a smartphone in Cocody Abidjan. Warm tropical sunlight, deep carmine red branding touches, stylish terracotta background." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDIZcZjCd1MwOIy0XmveA2QAIoahGqUbrUlm4Xx14PFkyIu65bL3iN1-Uq6VG1pRfY3RfJwo4gZkHxI8-vwaGn6TIuWN4kPxNs-dmRmgzV4T04AsdKZdA2p5ZzFXpwXIMsPuYjnJfPaWoxIFZP5-g11Zmx9RPXW_1QRcFU8uA5ZV_V902oP-xoRI-IJz3mMWFLcTYdXDqzFNtuwUembIjfJ65fEGYnHXDqWMch2Q08')">
+<div class="absolute inset-0 bg-gradient-to-t from-on-surface/95 via-on-surface/50 to-transparent"></div>
+<div class="relative z-10 flex flex-col gap-1.5">
+<div class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-secondary-container text-on-secondary-container w-fit shadow-sm">
+<span class="material-symbols-outlined text-[14px]">bolt</span>
+<span class="font-caption text-caption uppercase tracking-wider">Festival d'Abidjan</span>
+</div>
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile text-on-primary leading-tight font-extrabold">Le Grand Marché d'Abidjan chez vous !</h2>
+<p class="font-body-sm text-body-sm text-surface-container-low line-clamp-1">Livraison express en 2h • Wave, OM, MTN &amp; Cash</p>
+<div class="flex items-center justify-between mt-1 pt-1">
+<button class="px-4 py-2 rounded-lg bg-primary-container text-on-primary font-label-md text-label-md shadow-md active:scale-95 transition-transform flex items-center gap-1" type="button">
+<span>Profiter des offres</span>
+<span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</button>
+<!-- Pagination dots -->
+<div class="flex items-center gap-1.5">
+<span class="w-4 h-1.5 rounded-full bg-primary-container"></span>
+<span class="w-1.5 h-1.5 rounded-full bg-surface-container-lowest/60"></span>
+<span class="w-1.5 h-1.5 rounded-full bg-surface-container-lowest/60"></span>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- 3. CATÉGORIES DYNAMIQUES (Tactile & Scroll) -->
+<div class="flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<span class="font-headline-md text-headline-md text-on-surface">Explorer les rayons</span>
+<a class="font-label-md text-label-md text-primary font-semibold flex items-center" href="#">
+          Tous <span class="material-symbols-outlined text-[16px]">chevron_right</span>
+</a>
+</div>
+<div class="flex items-start gap-3 overflow-x-auto pb-2 -mx-margin-mobile px-margin-mobile scroll-smooth">
+<!-- Catégorie 1: Mode & Pagne -->
+<a class="flex flex-col items-center gap-1.5 min-w-[70px] text-center group" href="#">
+<div class="w-14 h-14 rounded-full bg-primary-fixed flex items-center justify-center text-primary group-active:scale-95 transition-transform shadow-sm">
+<span class="material-symbols-outlined text-[26px]">apparel</span>
+</div>
+<span class="font-caption text-caption text-on-surface font-semibold leading-tight line-clamp-2">Mode &amp; Pagne</span>
+</a>
+<!-- Catégorie 2: High-Tech -->
+<a class="flex flex-col items-center gap-1.5 min-w-[70px] text-center group" href="#">
+<div class="w-14 h-14 rounded-full bg-surface-container-high flex items-center justify-center text-on-surface group-active:scale-95 transition-transform shadow-sm">
+<span class="material-symbols-outlined text-[26px]">smartphone</span>
+</div>
+<span class="font-caption text-caption text-on-surface font-semibold leading-tight line-clamp-2">High-Tech</span>
+</a>
+<!-- Catégorie 3: Électroménager -->
+<a class="flex flex-col items-center gap-1.5 min-w-[70px] text-center group" href="#">
+<div class="w-14 h-14 rounded-full bg-secondary-fixed flex items-center justify-center text-secondary group-active:scale-95 transition-transform shadow-sm">
+<span class="material-symbols-outlined text-[26px]">kitchen</span>
+</div>
+<span class="font-caption text-caption text-on-surface font-semibold leading-tight line-clamp-2">Électro</span>
+</a>
+<!-- Catégorie 4: Beauté & Soins -->
+<a class="flex flex-col items-center gap-1.5 min-w-[70px] text-center group" href="#">
+<div class="w-14 h-14 rounded-full bg-primary-fixed-dim/40 flex items-center justify-center text-primary-container group-active:scale-95 transition-transform shadow-sm">
+<span class="material-symbols-outlined text-[26px]">spa</span>
+</div>
+<span class="font-caption text-caption text-on-surface font-semibold leading-tight line-clamp-2">Beauté &amp; Soin</span>
+</a>
+<!-- Catégorie 5: Alimentation & Frais -->
+<a class="flex flex-col items-center gap-1.5 min-w-[70px] text-center group" href="#">
+<div class="w-14 h-14 rounded-full bg-tertiary-fixed flex items-center justify-center text-tertiary group-active:scale-95 transition-transform shadow-sm">
+<span class="material-symbols-outlined text-[26px]">restaurant</span>
+</div>
+<span class="font-caption text-caption text-on-surface font-semibold leading-tight line-clamp-2">Marché Frais</span>
+</a>
+<!-- Catégorie 6: Immobilier (Nouveau) -->
+<a class="relative flex flex-col items-center gap-1.5 min-w-[70px] text-center group" href="#">
+<span class="absolute -top-1 -right-0.5 bg-primary text-on-primary font-caption text-[9px] px-1 py-0.2 rounded-full uppercase font-bold z-10">New</span>
+<div class="w-14 h-14 rounded-full bg-surface-variant flex items-center justify-center text-primary-container group-active:scale-95 transition-transform shadow-sm">
+<span class="material-symbols-outlined text-[26px]">apartment</span>
+</div>
+<span class="font-caption text-caption text-on-surface font-semibold leading-tight line-clamp-2">Immobilier</span>
+</a>
+<!-- Catégorie 7: Services Pro -->
+<a class="flex flex-col items-center gap-1.5 min-w-[70px] text-center group" href="#">
+<div class="w-14 h-14 rounded-full bg-surface-container flex items-center justify-center text-on-surface group-active:scale-95 transition-transform shadow-sm">
+<span class="material-symbols-outlined text-[26px]">handyman</span>
+</div>
+<span class="font-caption text-caption text-on-surface font-semibold leading-tight line-clamp-2">Services Pro</span>
+</a>
+<!-- Catégorie 8: Auto & Moto -->
+<a class="flex flex-col items-center gap-1.5 min-w-[70px] text-center group" href="#">
+<div class="w-14 h-14 rounded-full bg-surface-container-high flex items-center justify-center text-on-surface group-active:scale-95 transition-transform shadow-sm">
+<span class="material-symbols-outlined text-[26px]">two_wheeler</span>
+</div>
+<span class="font-caption text-caption text-on-surface font-semibold leading-tight line-clamp-2">Auto &amp; Moto</span>
+</a>
+</div>
+</div>
+<!-- 4. BOUTIQUES VÉRIFIÉES DE VOTRE VILLE (Marchands locaux) -->
+<div class="flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<div>
+<h3 class="font-headline-md text-headline-md text-on-surface">Boutiques à Cocody &amp; Abidjan</h3>
+<p class="font-caption text-caption text-tertiary flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">verified</span> Commerçants certifiés KYC Vandora
+          </p>
+</div>
+<a class="font-label-md text-label-md text-primary font-semibold" href="#">Voir tout (142)</a>
+</div>
+<div class="flex items-stretch gap-3 overflow-x-auto pb-2 -mx-margin-mobile px-margin-mobile scroll-smooth">
+<!-- Boutique 1 -->
+<div class="min-w-[240px] max-w-[240px] p-space-sm bg-surface-container-lowest rounded-xl shadow-sm flex flex-col justify-between">
+<div class="flex items-start gap-2.5">
+<img class="w-12 h-12 rounded-lg object-cover bg-surface-container" data-alt="Logo of trendy high-end African fashion boutique in Cocody Abidjan with golden wax pattern details, white background, modern minimalist emblem" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBFzL3XsR54v-F8cs9oLrX4f_51FQtFO9onaw0Z3344DTeaufilqqXAiQ2JIYqVAo5xpaJOyrOXNk2mBfQHZ8zWefkxHXatnZJQARoO77J9SNXuxBRXhWJVI9KudsHT5fgLi3swRZm3WtHuBWcCmFFKn0FNXG_d3XS7d2aDEmy-hVa4V77Jfc6qikgN6B_oRXLURhhr60bRLXfF7p1M57sZozrdOkCdRLt9ftJh_N8"/>
+<div class="flex-1 min-w-0">
+<div class="flex items-center gap-1">
+<h4 class="font-label-md text-label-md text-on-surface font-bold truncate">Abidjan Mode Création</h4>
+<span class="material-symbols-outlined text-[16px] text-tertiary" title="Vérifié">verified</span>
+</div>
+<p class="font-caption text-caption text-on-surface-variant truncate">Cocody Deux-Plateaux • 1.8 km</p>
+<div class="flex items-center gap-1 mt-0.5">
+<span class="material-symbols-outlined text-[13px] text-secondary-container" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="font-label-sm text-label-sm font-bold text-on-surface">4.9</span>
+<span class="font-caption text-caption text-on-surface-variant">(310 ventes)</span>
+</div>
+</div>
+</div>
+<div class="mt-2.5 pt-2 flex items-center justify-between bg-surface-container-low px-2 py-1.5 rounded-lg">
+<span class="font-caption text-caption text-tertiary font-semibold flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">electric_bolt</span> Livré en 40 min
+            </span>
+<button class="font-label-sm text-label-sm text-primary font-bold" type="button">Visiter</button>
+</div>
+</div>
+<!-- Boutique 2 -->
+<div class="min-w-[240px] max-w-[240px] p-space-sm bg-surface-container-lowest rounded-xl shadow-sm flex flex-col justify-between">
+<div class="flex items-start gap-2.5">
+<img class="w-12 h-12 rounded-lg object-cover bg-surface-container" data-alt="Modern smartphone accessories brand logo Koumassi Tech Express minimalist tech iconography in blue and red on crisp square background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA1NfpGLR3uKEjAaQZpd-uwWEJtCtKibb3baWrU-uEhX4D86Dquvn39Tnn7jSt7IBdAWi_WfuSnl6gnVglrUb-nQ1d56Rwhm6lypPZoyw4Wr1_thiHqpxf7RlRXBPhUvJqD9hvCoNgtCo4xGSCLj4JR6TlYKwLaTPyW8JTORshOyh4dC40iNJ05ZStfffTWj1z0Ssm7hnlM9g8Yne2k70ynu2lOSfZEphEiBDyfTOg"/>
+<div class="flex-1 min-w-0">
+<div class="flex items-center gap-1">
+<h4 class="font-label-md text-label-md text-on-surface font-bold truncate">Koumassi Tech Express</h4>
+<span class="material-symbols-outlined text-[16px] text-tertiary" title="Vérifié">verified</span>
+</div>
+<p class="font-caption text-caption text-on-surface-variant truncate">Grand Carrefour • 3.2 km</p>
+<div class="flex items-center gap-1 mt-0.5">
+<span class="material-symbols-outlined text-[13px] text-secondary-container" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="font-label-sm text-label-sm font-bold text-on-surface">4.8</span>
+<span class="font-caption text-caption text-on-surface-variant">(1 420 ventes)</span>
+</div>
+</div>
+</div>
+<div class="mt-2.5 pt-2 flex items-center justify-between bg-surface-container-low px-2 py-1.5 rounded-lg">
+<span class="font-caption text-caption text-secondary font-semibold flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">schedule</span> Livré en 1h30
+            </span>
+<button class="font-label-sm text-label-sm text-primary font-bold" type="button">Visiter</button>
+</div>
+</div>
+<!-- Boutique 3 -->
+<div class="min-w-[240px] max-w-[240px] p-space-sm bg-surface-container-lowest rounded-xl shadow-sm flex flex-col justify-between">
+<div class="flex items-start gap-2.5">
+<img class="w-12 h-12 rounded-lg object-cover bg-surface-container" data-alt="Organic grocery store logo Le Panier Bio d'Angre with fresh tropical fruits basket illustration on white background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA-HLza385JzvvqqbesLzTQtjwQR0O49ShxmZaDObXu6NfYVmpgWB8X4bRm2zVFM0WzuDO2s0ZBPxay7wZ_fgQcSsYgBUUd-JrnhU-1mNTiHzhm6a3IjvDqq72BrRXbg_4v_ixv7OTHgN7P6Qlwyp_W18VAYjxQDGta_j4RsEceW7dt07LTepYZWiOvqLUH1gtHaBsBGHy9w8SDhTT72R8rhP41iI4XMT6gr3qEZcs"/>
+<div class="flex-1 min-w-0">
+<div class="flex items-center gap-1">
+<h4 class="font-label-md text-label-md text-on-surface font-bold truncate">Le Panier Bio d'Angré</h4>
+<span class="material-symbols-outlined text-[16px] text-tertiary" title="Vérifié">verified</span>
+</div>
+<p class="font-caption text-caption text-on-surface-variant truncate">Cocody Angré 8ème • 2.1 km</p>
+<div class="flex items-center gap-1 mt-0.5">
+<span class="material-symbols-outlined text-[13px] text-secondary-container" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="font-label-sm text-label-sm font-bold text-on-surface">5.0</span>
+<span class="font-caption text-caption text-on-surface-variant">(580 ventes)</span>
+</div>
+</div>
+</div>
+<div class="mt-2.5 pt-2 flex items-center justify-between bg-surface-container-low px-2 py-1.5 rounded-lg">
+<span class="font-caption text-caption text-tertiary font-semibold flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">electric_bolt</span> Livré en 30 min
+            </span>
+<button class="font-label-sm text-label-sm text-primary font-bold" type="button">Visiter</button>
+</div>
+</div>
+</div>
+</div>
+<!-- 5. VENTES FLASH AVEC DÉCOMPTE TEMPS RÉEL -->
+<div class="flex flex-col gap-space-sm bg-primary-fixed/20 p-space-sm rounded-xl">
+<!-- Header Flash Sales -->
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-primary-container text-[22px] animate-bounce">bolt</span>
+<div>
+<h3 class="font-headline-md text-headline-md text-primary font-extrabold leading-none">Offres Éclair du Jour</h3>
+<span class="font-caption text-caption text-on-surface-variant">Stocks limités Abidjan</span>
+</div>
+</div>
+<!-- Décompte interactif -->
+<div class="flex items-center gap-1 bg-primary-container text-on-primary px-2 py-1 rounded-md font-mono font-bold text-label-sm" id="flashTimer">
+<span id="hours">04</span>h : <span id="minutes">28</span>m : <span id="seconds">12</span>s
+        </div>
+</div>
+<!-- Grille 2 Colonnes Produits Flash -->
+<div class="grid grid-cols-2 gap-gutter-mobile">
+<!-- Produit Flash 1 -->
+<div class="bg-surface-container-lowest rounded-lg p-2 flex flex-col justify-between shadow-sm relative group">
+<div class="relative w-full aspect-square rounded-md overflow-hidden bg-surface-container">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform" data-alt="High quality commercial studio photograph of a rechargeable portable solar standing fan with LED light and USB charger on clean white background, high detail, product photography" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB75mdt-mUaTeeWhZf0cSBVy9lvGRm786WxttnU2fxnL4WkbYDPlE2oiYpgcPEOPRXZvkHnvYVBf5Ugada6XYOFF6vpJq8dx02A79vSGKT6l0oCb8gXWrcKRJK3HOMGbSzIqsXlzXz4iPjF5ON_f0bhm1EC8i-jmA71Fm4FYHccD4G-NV8lMohiNRM9G7JtQV55sI9XyIos6KHhiqY8kQwh6-pqKzyz3SMuCQBbLWE"/>
+<span class="absolute top-1 left-1 bg-primary text-on-primary font-caption text-[10px] font-extrabold px-1.5 py-0.5 rounded">-42%</span>
+<button aria-label="Favori" class="absolute top-1 right-1 w-7 h-7 rounded-full bg-surface-container-lowest/80 backdrop-blur-sm flex items-center justify-center text-on-surface-variant hover:text-primary" type="button">
+<span class="material-symbols-outlined text-[16px]">favorite</span>
+</button>
+</div>
+<div class="flex flex-col gap-1 mt-2">
+<div class="flex items-center gap-1 text-secondary">
+<span class="material-symbols-outlined text-[13px]">bolt</span>
+<span class="font-caption text-caption font-bold">Express 2h</span>
+</div>
+<h4 class="font-body-sm text-body-sm text-on-surface font-semibold line-clamp-2 leading-tight">Ventilateur Solaire Rechargeable 16'' + Lampe LED</h4>
+<div class="flex flex-col">
+<span class="font-price-card text-price-card text-primary font-extrabold">17 500 FCFA</span>
+<span class="font-price-strikethrough text-price-strikethrough text-on-surface-variant/70 line-through">30 000 FCFA</span>
+</div>
+<span class="font-caption text-caption text-on-surface-variant truncate">Koumassi Tech • Abidjan</span>
+<button class="w-full mt-1 py-1.5 rounded bg-primary-container text-on-primary font-label-sm text-label-sm font-bold flex items-center justify-center gap-1 active:scale-95 transition-transform" type="button">
+<span class="material-symbols-outlined text-[16px]">add_shopping_cart</span> Ajouter
+            </button>
+</div>
+</div>
+<!-- Produit Flash 2 -->
+<div class="bg-surface-container-lowest rounded-lg p-2 flex flex-col justify-between shadow-sm relative group">
+<div class="relative w-full aspect-square rounded-md overflow-hidden bg-surface-container">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform" data-alt="Authentic colorful traditional modern Ivorian Wax fabric dress styled on mannequin with elegant accessories, warm lighting, vibrant African fashion catalog photo" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAJzUad5DT-1G6yEwhOYqaVMtQAc618x5bkvRjVLa4Ssl7j490TpGL6SHqWyJ5Ttgyql1QZtjtsXlEyEo7d1KXUsWikoHmpAqqFDpt4F3wAl5o-7LyNexmDl3-lV7Pvna-_iQMiY5vDRxlGEYx7Eb3kyUif1jNIyqtjII1wnOTBm8untt8hg_ni77P7-z7sHXjkQgkzv9WyLA6O1-8JacjB-c5s-TVQQPrMO-WDgi8"/>
+<span class="absolute top-1 left-1 bg-primary text-on-primary font-caption text-[10px] font-extrabold px-1.5 py-0.5 rounded">-35%</span>
+<button aria-label="Favori" class="absolute top-1 right-1 w-7 h-7 rounded-full bg-surface-container-lowest/80 backdrop-blur-sm flex items-center justify-center text-on-surface-variant hover:text-primary" type="button">
+<span class="material-symbols-outlined text-[16px]">favorite</span>
+</button>
+</div>
+<div class="flex flex-col gap-1 mt-2">
+<div class="flex items-center gap-1 text-tertiary">
+<span class="material-symbols-outlined text-[13px]">verified</span>
+<span class="font-caption text-caption font-bold">Créateur Certifié</span>
+</div>
+<h4 class="font-body-sm text-body-sm text-on-surface font-semibold line-clamp-2 leading-tight">Ensemble Bazin Riche Brodé Style Chic Abidjan</h4>
+<div class="flex flex-col">
+<span class="font-price-card text-price-card text-primary font-extrabold">24 000 FCFA</span>
+<span class="font-price-strikethrough text-price-strikethrough text-on-surface-variant/70 line-through">37 000 FCFA</span>
+</div>
+<span class="font-caption text-caption text-on-surface-variant truncate">Abidjan Mode • Cocody</span>
+<button class="w-full mt-1 py-1.5 rounded bg-primary-container text-on-primary font-label-sm text-label-sm font-bold flex items-center justify-center gap-1 active:scale-95 transition-transform" type="button">
+<span class="material-symbols-outlined text-[16px]">add_shopping_cart</span> Ajouter
+            </button>
+</div>
+</div>
+</div>
+</div>
+<!-- 6. PRODUITS POPULAIRES & TENDANCES À ABIDJAN -->
+<div class="flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<h3 class="font-headline-md text-headline-md text-on-surface">Tendances de la semaine</h3>
+<span class="font-caption text-caption text-secondary font-bold bg-secondary-fixed/50 px-2 py-0.5 rounded-full">Top Ventes</span>
+</div>
+<div class="grid grid-cols-2 gap-gutter-mobile">
+<!-- Produit Populaire 1 -->
+<div class="bg-surface-container-lowest rounded-lg p-2 flex flex-col justify-between shadow-sm">
+<div class="relative w-full aspect-square rounded-md overflow-hidden bg-surface-container">
+<img class="w-full h-full object-cover" data-alt="Sleek modern 5G smartphone midnight black reflecting soft warm light studio product photography against minimalist gradient backdrop" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCil8eY17mRb-aI6DY_zxmg6BO9FWux9jeQ6L9kBV8rwgsAKYsUI65_EEaBFNwA-TpsoQTPxOGjl5Y-fkDJVMX9Pv0r6Bub9PnKWRUUSV5EG6Whaj-bVXSINc7GKjDJiPZM4d6asrkEfst8UT3EZJb7AnW1OBv8hv4MZBFjcvFCMzIr4NgSDbypP5ApF-xRiZENrJYPuzpdlbXXamDkkBGOJQoKuUj1C0QXkGHHRbQ"/>
+<span class="absolute bottom-1 left-1 bg-tertiary text-on-tertiary font-caption text-[9px] font-bold px-1.5 py-0.5 rounded">Garantie 12 Mois</span>
+</div>
+<div class="flex flex-col gap-1 mt-2">
+<h4 class="font-body-sm text-body-sm text-on-surface font-semibold line-clamp-2 leading-tight">Smartphone Nova 128Go • Double SIM 4G/5G</h4>
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[13px] text-secondary-container" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="font-label-sm text-label-sm font-bold text-on-surface">4.8</span>
+<span class="font-caption text-caption text-tertiary">(Stock dispo)</span>
+</div>
+<span class="font-price-card text-price-card text-primary font-extrabold">85 000 FCFA</span>
+<span class="font-caption text-caption text-on-surface-variant truncate">Plateau Digital Hub</span>
+<button class="w-full mt-1 py-1.5 rounded bg-surface-container-high text-on-surface font-label-sm text-label-sm font-bold flex items-center justify-center gap-1 active:scale-95 transition-transform" type="button">
+<span class="material-symbols-outlined text-[16px]">visibility</span> Détails
+            </button>
+</div>
+</div>
+<!-- Produit Populaire 2 -->
+<div class="bg-surface-container-lowest rounded-lg p-2 flex flex-col justify-between shadow-sm">
+<div class="relative w-full aspect-square rounded-md overflow-hidden bg-surface-container">
+<img class="w-full h-full object-cover" data-alt="Traditional unrefined organic pure Ivory Coast shea butter jar with raw yellow butter chunks and fresh leaves clean luxury organic cosmetic setup" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB-Z2z8WftVpeyfGpfbOAvi-9_4H9gw9lBRlSHOLKCKPrTxzkUe5pWacJYBqZYiP3AAbkVG4EVT_gIpnPJI2mnRO30lLuuKDxwqkZbpYq81zs3twGT9y1HDWok_n_UR7gWCTMy1E_GLrurUqiHxQIRpNTo_bR7Uf5-WBQjwy78yDlH81U3MU6Kp8wWrweFxWvuByflN47c5TbWkjEtenSXq6l9iG441iOEFGhHlhtU"/>
+<span class="absolute bottom-1 left-1 bg-secondary text-on-secondary font-caption text-[9px] font-bold px-1.5 py-0.5 rounded">100% Naturel</span>
+</div>
+<div class="flex flex-col gap-1 mt-2">
+<h4 class="font-body-sm text-body-sm text-on-surface font-semibold line-clamp-2 leading-tight">Pur Beurre de Karité Bio de Korhogo - 500g</h4>
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[13px] text-secondary-container" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="font-label-sm text-label-sm font-bold text-on-surface">5.0</span>
+<span class="font-caption text-caption text-tertiary">(En stock)</span>
+</div>
+<span class="font-price-card text-price-card text-primary font-extrabold">4 500 FCFA</span>
+<span class="font-caption text-caption text-on-surface-variant truncate">Coopérative Savane</span>
+<button class="w-full mt-1 py-1.5 rounded bg-surface-container-high text-on-surface font-label-sm text-label-sm font-bold flex items-center justify-center gap-1 active:scale-95 transition-transform" type="button">
+<span class="material-symbols-outlined text-[16px]">add_shopping_cart</span> Panier
+            </button>
+</div>
+</div>
+</div>
+</div>
+<!-- 7. SECTION IMMOBILIER VANDORA IMMO -->
+<div class="flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-primary-container text-[22px]">apartment</span>
+<h3 class="font-headline-md text-headline-md text-on-surface">Vandora Immobilier</h3>
+</div>
+<a class="font-label-md text-label-md text-primary font-semibold" href="#">Toutes les offres</a>
+</div>
+<p class="font-caption text-caption text-on-surface-variant -mt-1">Agences agréées &amp; titres fonciers (ACD) vérifiés par huissier</p>
+<!-- Carte Grand Format Bien en Vedette -->
+<div class="bg-surface-container-lowest rounded-xl overflow-hidden shadow-sm flex flex-col">
+<div class="relative w-full aspect-[16/9]" data-alt="Luxurious contemporary duplex villa in Cocody Riviera Abidjan with lush tropical garden, clean paved driveway, large modern windows, sunny afternoon West African architecture" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDk5isi3rOy5mhPDTS9iRhOruM3ypSPjJzojTn86mF42fNCLyj6wRILgqs1B8gJxr3GrT3ceW88pX6OJSlciIC7z6OgVcqHLOqPMkUP27S_NLVBsm4AAU0jHceBZBg35rU9ZX9601FSWJ4EDIL-m-g-0Tvh_N-XJPmtUDr2p1hr8Tr1NQXQFGYrry8OT9Irwgyd-vzN7dDvyzfZ6cSmoAPDhaRgcpaV3ABJ3KXa_r4')">
+<div class="absolute top-2 left-2 flex items-center gap-1 bg-tertiary text-on-tertiary px-2 py-0.5 rounded-full font-label-sm text-label-sm shadow">
+<span class="material-symbols-outlined text-[14px]">gavel</span> Titre Foncier ACD Vérifié
+          </div>
+<div class="absolute top-2 right-2 bg-inverse-surface/80 backdrop-blur-md text-inverse-on-surface px-2 py-0.5 rounded-md font-label-sm text-label-sm">
+            Exclusivité
+          </div>
+</div>
+<div class="p-space-sm flex flex-col gap-2">
+<div class="flex items-baseline justify-between">
+<span class="font-price-hero text-price-hero text-primary font-extrabold">120 000 000 FCFA</span>
+<span class="font-caption text-caption text-on-surface-variant font-medium">À Vendre</span>
+</div>
+<h4 class="font-headline-sm text-on-surface font-bold">Villa Duplex 5 Pièces avec Jardin Privatif</h4>
+<div class="flex items-center gap-3 text-on-surface-variant font-body-sm text-body-sm">
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-[16px]">bed</span> 4 Ch.</span>
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-[16px]">bathtub</span> 3 Sdb</span>
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-[16px]">square_foot</span> 380 m²</span>
+<span class="flex items-center gap-1 text-primary"><span class="material-symbols-outlined text-[16px]">location_on</span> Riviera 4</span>
+</div>
+<div class="flex items-center gap-2 mt-1 pt-2 bg-surface-container-low p-2 rounded-lg justify-between">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-tertiary text-[20px]">verified_user</span>
+<span class="font-label-sm text-label-sm text-on-surface">Agence Immobilière Ivoire Prestige</span>
+</div>
+<button class="px-3 py-1.5 rounded-md bg-primary-container text-on-primary font-label-sm text-label-sm font-bold active:scale-95 transition-transform" type="button">
+              Visiter
+            </button>
+</div>
+</div>
+</div>
+</div>
+<!-- 8. SERVICES DISPONIBLES & PAIEMENTS INTÉGRÉS (Réassurance locale) -->
+<div class="flex flex-col gap-space-sm bg-surface-container-low p-space-sm rounded-xl">
+<span class="font-headline-md text-headline-md text-on-surface">Pourquoi choisir Vandora ?</span>
+<!-- Grille 2x2 Réassurance -->
+<div class="grid grid-cols-2 gap-space-sm">
+<div class="p-2.5 rounded-lg bg-surface-container-lowest flex flex-col gap-1 shadow-sm">
+<div class="w-8 h-8 rounded-full bg-secondary-fixed/50 flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined text-[18px]">payments</span>
+</div>
+<span class="font-label-md text-label-md font-bold text-on-surface">Mobile Money &amp; Cash</span>
+<span class="font-caption text-caption text-on-surface-variant leading-tight">Wave, OM, MTN, Moov &amp; paiement à la livraison sécurisé.</span>
+</div>
+<div class="p-2.5 rounded-lg bg-surface-container-lowest flex flex-col gap-1 shadow-sm">
+<div class="w-8 h-8 rounded-full bg-tertiary-fixed/60 flex items-center justify-center text-tertiary">
+<span class="material-symbols-outlined text-[18px]">local_shipping</span>
+</div>
+<span class="font-label-md text-label-md font-bold text-on-surface">12 Communes d'Abidjan</span>
+<span class="font-caption text-caption text-on-surface-variant leading-tight">Livraison motorisée rapide avec suivi GPS en direct.</span>
+</div>
+<div class="p-2.5 rounded-lg bg-surface-container-lowest flex flex-col gap-1 shadow-sm">
+<div class="w-8 h-8 rounded-full bg-primary-fixed flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[18px]">verified</span>
+</div>
+<span class="font-label-md text-label-md font-bold text-on-surface">Vendeurs Vérifiés</span>
+<span class="font-caption text-caption text-on-surface-variant leading-tight">Contrôle strict des pièces d'identité et du registre RCCM.</span>
+</div>
+<div class="p-2.5 rounded-lg bg-surface-container-lowest flex flex-col gap-1 shadow-sm">
+<div class="w-8 h-8 rounded-full bg-surface-container-highest flex items-center justify-center text-on-surface">
+<span class="material-symbols-outlined text-[18px]">support_agent</span>
+</div>
+<span class="font-label-md text-label-md font-bold text-on-surface">Support 7j/7 &amp; AI</span>
+<span class="font-caption text-caption text-on-surface-variant leading-tight">Assistance téléphonique locale et aide instantanée.</span>
+</div>
+</div>
+<!-- Bannière Recrutement Marchand (Devenir Vendeur) -->
+<div class="mt-2 p-3 rounded-lg bg-gradient-to-r from-primary-container to-primary text-on-primary flex items-center justify-between shadow-sm">
+<div class="flex flex-col pr-2">
+<span class="font-label-md text-label-md font-extrabold uppercase tracking-wide text-secondary-fixed">Vous êtes commerçant ?</span>
+<span class="font-body-sm text-body-sm text-surface-container-lowest">Ouvrez votre boutique en 5 min sur Vandora.</span>
+</div>
+<button class="whitespace-nowrap px-3 py-1.5 rounded-md bg-surface-container-lowest text-primary font-label-md text-label-md font-extrabold active:scale-95 transition-transform shadow" type="button">
+          Vendre ici
+        </button>
+</div>
+</div>
+</div>
+</div>
+<script>
+  (function() {
+    // 1. Décompte dynamique des ventes flash
+    let secondsLeft = 4 * 3600 + 28 * 60 + 12;
+    const hoursEl = document.getElementById('hours');
+    const minutesEl = document.getElementById('minutes');
+    const secondsEl = document.getElementById('seconds');
+
+    if (hoursEl && minutesEl && secondsEl) {
+      setInterval(() => {
+        if (secondsLeft > 0) {
+          secondsLeft--;
+          const h = Math.floor(secondsLeft / 3600);
+          const m = Math.floor((secondsLeft % 3600) / 60);
+          const s = secondsLeft % 60;
+          hoursEl.textContent = String(h).padStart(2, '0');
+          minutesEl.textContent = String(m).padStart(2, '0');
+          secondsEl.textContent = String(s).padStart(2, '0');
+        }
+      }, 1000);
+    }
+
+    // 2. Gestion interactive du Modal Commune
+    const communeBtn = document.getElementById('communeBtn');
+    const communeSheet = document.getElementById('communeSheet');
+    const closeCommuneBtn = document.getElementById('closeCommuneBtn');
+    const selectedCommuneText = document.getElementById('selectedCommuneText');
+    const communeOptions = document.querySelectorAll('.commune-opt');
+
+    if (communeBtn && communeSheet) {
+      communeBtn.addEventListener('click', () => {
+        communeSheet.classList.remove('hidden');
+        communeSheet.classList.add('flex');
+      });
+
+      const closeSheet = () => {
+        communeSheet.classList.add('hidden');
+        communeSheet.classList.remove('flex');
+      };
+
+      if (closeCommuneBtn) {
+        closeCommuneBtn.addEventListener('click', closeSheet);
+      }
+
+      communeSheet.addEventListener('click', (e) => {
+        if (e.target === communeSheet) closeSheet();
+      });
+
+      communeOptions.forEach(opt => {
+        opt.addEventListener('click', () => {
+          const commune = opt.getAttribute('data-commune');
+          if (selectedCommuneText && commune) {
+            selectedCommuneText.textContent = commune + ', Abidjan';
+          }
+          closeSheet();
+        });
+      });
+    }
+  })();
+</script></main><nav class="fixed bottom-0 w-full z-50 pb-safe bg-surface-container-lowest/95 backdrop-blur-xl shadow-[0_-4px_16px_rgba(15,23,42,0.06)]" data-active-classes="text-primary font-bold"><div class="flex items-center justify-around h-16 px-space-xs"><a aria-current="page" class="flex flex-col items-center justify-center min-w-[56px] min-h-[44px] py-1 transition-colors text-primary font-bold" data-path="accueil" href="#"><span class="material-symbols-outlined text-[22px]">home</span><span class="font-caption text-caption mt-0.5">Accueil</span></a><a class="flex flex-col items-center justify-center min-w-[56px] min-h-[44px] py-1 text-on-surface-variant hover:text-on-surface transition-colors" data-path="boutiques" href="#"><span class="material-symbols-outlined text-[22px]">storefront</span><span class="font-caption text-caption mt-0.5">Boutiques</span></a><a class="flex flex-col items-center justify-center min-w-[56px] min-h-[44px] py-1 text-on-surface-variant hover:text-on-surface transition-colors" data-path="immobilier" href="#"><span class="material-symbols-outlined text-[22px]">apartment</span><span class="font-caption text-caption mt-0.5">Immobilier</span></a><a class="relative flex flex-col items-center justify-center min-w-[56px] min-h-[44px] py-1 text-on-surface-variant hover:text-on-surface transition-colors" data-path="panier" href="#"><div class="relative flex items-center justify-center"><span class="material-symbols-outlined text-[22px]">shopping_cart</span><span class="absolute -top-1.5 -right-2 min-w-[16px] h-4 px-1 rounded-full bg-primary-container text-on-primary font-caption text-[10px] leading-none flex items-center justify-center">0</span></div><span class="font-caption text-caption mt-0.5">Panier</span></a><a class="flex flex-col items-center justify-center min-w-[56px] min-h-[44px] py-1 text-on-surface-variant hover:text-on-surface transition-colors" data-path="compte" href="#"><span class="material-symbols-outlined text-[22px]">person</span><span class="font-caption text-caption mt-0.5">Compte</span></a></div></nav></body></html>
